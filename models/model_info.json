@@ -1,0 +1,6 @@
+{
+    "best_model": "LightGBM",
+    "roc_auc": 0.6708,
+    "train_samples": 1078144,
+    "test_samples": 269537
+}
